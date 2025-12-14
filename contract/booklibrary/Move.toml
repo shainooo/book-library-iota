@@ -1,0 +1,9 @@
+[package]
+name = "booklibrary"
+version = "1.0.0"
+edition = "2024.beta"
+
+[dependencies]
+
+[addresses]
+booklibrary = "0x0"
